@@ -15,3 +15,7 @@ The same clean game checkout built an unsigned iOS ARM64 device app with the TMN
 ## Credits
 
 Robert McNiel coordinated the Apple port and device testing. OpenAI Codex contributed Apple platform integration, rendering fixes, build tooling, and packaging. Saulob and the upstream contributors maintain the Xbox 360 recompile. Upstream components retain their original credits and licenses.
+
+## Support
+
+[Support Robert McNiel’s porting work on Venmo](https://www.venmo.com/u/Rob808_2002).
