@@ -1,0 +1,11 @@
+# Only publication files belong in this patch repository.
+*
+!/.gitignore
+!/README.md
+!/BUILD.md
+!/LICENSE
+!/LICENSE-ReXGlue
+!/LICENSE-SDL
+!/apple-port.patch
+!/rexglue-apple.patch
+!/sdl-uikit.patch

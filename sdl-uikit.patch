@@ -1,0 +1,35 @@
+diff --git a/src/video/uikit/SDL_uikitappdelegate.m b/src/video/uikit/SDL_uikitappdelegate.m
+index 4f40d93..efc56de 100644
+--- a/src/video/uikit/SDL_uikitappdelegate.m
++++ b/src/video/uikit/SDL_uikitappdelegate.m
+@@ -1,3 +1,4 @@
++#import <os/log.h>
+ /*
+   Simple DirectMedia Layer
+   Copyright (C) 1997-2026 Sam Lantinga <slouken@libsdl.org>
+@@ -361,6 +362,7 @@ API_AVAILABLE(ios(13.0))
+ 
+ - (void)scene:(UIScene *)scene willConnectToSession:(UISceneSession *)session options:(UISceneConnectionOptions *)connectionOptions
+ {
++    os_log_error(OS_LOG_DEFAULT, "TMNT startup: scene will connect");
+     if (![scene isKindOfClass:[UIWindowScene class]]) {
+         return;
+     }
+@@ -422,6 +424,7 @@ API_AVAILABLE(ios(13.0))
+         [self handleURL:urlContext.URL];
+     }
+ 
++    os_log_error(OS_LOG_DEFAULT, "TMNT startup: scene ready");
+     SDL_SetMainReady();
+     [self performSelector:@selector(postFinishLaunch) withObject:nil afterDelay:0.0];
+ }
+@@ -490,7 +493,9 @@ API_AVAILABLE(ios(13.0))
+     [self performSelector:@selector(hideLaunchScreen) withObject:nil afterDelay:0.0];
+ 
+     SDL_SetiOSEventPump(true);
++    os_log_error(OS_LOG_DEFAULT, "TMNT startup: calling game entry");
+     exit_status = SDL_CallMainFunction(forward_argc, forward_argv, forward_main);
++    os_log_error(OS_LOG_DEFAULT, "TMNT startup: game entry returned %{public}d", exit_status);
+     SDL_SetiOSEventPump(false);
+ 
+     if (launchWindow) {
