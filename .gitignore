@@ -9,3 +9,7 @@
 !/apple-port.patch
 !/rexglue-apple.patch
 !/sdl-uikit.patch
+!/Launcher.swift
+!/LauncherInfo.plist
+!/build-macos.sh
+!/make-launcher.sh
