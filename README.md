@@ -10,7 +10,7 @@ Follow [the pinned build instructions](BUILD.md) for macOS arm64 or iOS arm64. T
 
 A clean checkout of upstream v0.2.0 accepted the public game patch. Both local XEX hashes matched and ReXGlue regenerated the game and module. The macOS executable and module linked as ARM64 against the freshly built patched RelWithDebInfo SDK. The Vulkan vertex parity test passed. A 12-second isolated launch validated the game files and rendered frames through MoltenVK. The primitive-restart warning still appeared. Title screen and Stage 1 were outside this smoke check.
 
-The same clean game checkout built an unsigned iOS ARM64 device app with the TMNT_r module and one shared SDL3 framework. This check ended at build and bundle inspection. Earlier on-device gameplay worked on an iPhone 15 Pro Max and the phone ran hot.
+The same clean game checkout built an unsigned iOS ARM64 device app with the TMNT_r module and one shared SDL3 framework. This check ended at build and bundle inspection. Earlier gameplay testing on an iPhone 15 Pro Max worked. The tester attributed the heat to that device’s thermal behavior. On mobile builds that expose the settings, use a 30 FPS cap and 1× render scale to reduce the workload.
 
 ## Credits
 
